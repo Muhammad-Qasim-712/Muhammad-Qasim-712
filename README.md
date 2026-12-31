@@ -7,7 +7,8 @@ I build Python and AI tools, and I have taught technology in government schools 
 ## Projects
 
 - **[School Timetable Manager](https://github.com/Muhammad-Qasim-712/school-timetable-manager):** an offline desktop app that builds and checks a school's weekly timetable. Built with Python, Flet, SQLite and Google OR-Tools, with 870 automated tests.
-- **[RAG and vision assistant](https://github.com/Muhammad-Qasim-712/rag-vision-assistant):** answers questions about your documents and detects objects in images. Built with Streamlit, Gemini, FAISS and YOLO.
+- **[ShopBot](https://github.com/Muhammad-Qasim-712/shopbot):** an AI shopping assistant that finds products and manages orders by chat. The code, not the AI model, checks every order and waits for the customer to confirm. Built with Python, FastAPI and SQLite.
+- **[Dukan Form](https://github.com/Muhammad-Qasim-712/dukan-form):** a mobile record form in Urdu for a fruit and vegetable shop, with no server to host. Claude reads the photographed records and fills in the sheet. Built with Google Apps Script, Sheets and Drive.
 - **[FastAPI task manager](https://github.com/Muhammad-Qasim-712/fastapi-task-manager):** a tested REST API with a simple web page.
 
 ## Now
