@@ -6,13 +6,14 @@ I build Python and AI tools, and I have taught technology in government schools 
 
 ## Projects
 
+- **[School Timetable Manager](https://github.com/Muhammad-Qasim-712/school-timetable-manager):** an offline desktop app that builds and checks a school's weekly timetable. Built with Python, Flet, SQLite and Google OR-Tools, with 870 automated tests.
 - **[RAG and vision assistant](https://github.com/Muhammad-Qasim-712/rag-vision-assistant):** answers questions about your documents and detects objects in images. Built with Streamlit, Gemini, FAISS and YOLO.
 - **[FastAPI task manager](https://github.com/Muhammad-Qasim-712/fastapi-task-manager):** a tested REST API with a simple web page.
 
 ## Now
 
 - Learning to build MCP servers and AI agents
-- Preparing to publish my School Timetable Manager, a desktop app made with Python, Flet and SQLite
+- Planning an MCP server for the School Timetable Manager
 
 ## Skills
 
