@@ -22,4 +22,4 @@ Python, SQL, machine learning, scikit-learn, Pandas, prompt writing, Claude Code
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/qasim-muhammad-829092b9/) | [qasim2itec@gmail.com](mailto:qasim2itec@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/muhammad-qasim-829092b9/) | [qasim2itec@gmail.com](mailto:qasim2itec@gmail.com)
